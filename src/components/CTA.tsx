@@ -19,9 +19,12 @@ export const CTA = () => {
               variant="outline"
               size="lg"
               className="bg-background text-foreground border-background hover:bg-background/90 group"
+              asChild
             >
-              Add to Slack Now
-              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              <a href="https://github.com/melvinadu/cash-pr-bot" target="_blank" rel="noopener noreferrer">
+                Add to Slack Now
+                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              </a>
             </Button>
           </div>
         </div>

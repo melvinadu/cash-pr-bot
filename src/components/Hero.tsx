@@ -28,12 +28,16 @@ export const Hero = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto animate-fade-in [animation-delay:300ms]">
-            <Button variant="hero" size="lg" className="group">
-              Add to Slack
-              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            <Button variant="hero" size="lg" className="group" asChild>
+              <a href="https://github.com/melvinadu/cash-pr-bot" target="_blank" rel="noopener noreferrer">
+                Add to Slack
+                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              </a>
             </Button>
-            <Button variant="outline" size="lg">
-              View Demo
+            <Button variant="outline" size="lg" asChild>
+              <a href="https://github.com/melvinadu/cash-pr-bot" target="_blank" rel="noopener noreferrer">
+                View Demo
+              </a>
             </Button>
           </div>
 
